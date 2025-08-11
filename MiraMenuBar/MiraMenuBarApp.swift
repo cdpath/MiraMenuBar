@@ -2,16 +2,19 @@
 //  MiraMenuBarApp.swift
 //  MiraMenuBar
 //
-//  Created by Jingyi Liu on 2025/8/11.
+//
 //
 
+import AppKit
 import SwiftUI
 
 @main
 struct MiraMenuBarApp: App {
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+    
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        Settings {
+            EmptyView()
         }
     }
 }

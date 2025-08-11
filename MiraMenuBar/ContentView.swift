@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  MiraMenuBar
 //
-//  Created by Jingyi Liu on 2025/8/11.
+//
 //
 
 import SwiftUI
@@ -19,6 +19,3 @@ struct ContentView: View {
     }
 }
 
-#Preview {
-    ContentView()
-}

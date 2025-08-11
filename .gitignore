@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Xcode build artifacts
+build/
+DerivedData/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.moved-aside
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode user data
+**/*.xcuserstate
+**/*.xccheckout
+**/*.xcscmblueprint
+**/*.xcsettings
+**/*.xcworkspace/xcuserdata/
+**/*.xcodeproj/xcuserdata/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs and temps
+*.log
+*.orig
+*.rej
+*.swp
+*.swo
+
